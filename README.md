@@ -1,16 +1,28 @@
-## Hi there 👋
+# 👋🏻 Hi, Parsa here！
+<h3 align="center">I'm a Developer</h3>
 
-<!--
-**Par3aa/Par3aa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">Building things I wish already existed.</p>
+<p align="center">♾️ .NET   · ‌‌  🌐 Blazor ‌‌  · ‌‌  🧩 EF Core ‌‌  · ‌‌  🧮 SQL ‌‌  · ‌‌  🐙 Git</p>
 
-Here are some ideas to get you started:
+<p align="center">· ‌‌     · ‌‌     · ‌‌     · ‌‌     ·</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">I try to write <b>clean, efficient, and scalable</b> code.  <br />
+Given clear specs, I’m meticulous about UI details.</p>
+
+---
+
+## 🚀 What I'm Working On
+- Shaping my profile around **real-world needs**
+- Learning **TypeScript**
+- Exploring **React**
+
+
+---
+
+## 🎯 Priorities
+**`Simple` > `Clever`  
+`Readable` > `Smart`**  
+`Correct` > `Fast`  
+
+---
+<p align="center"><sub><i>Code. Learn. Build. Repeat.</i></sub></p>
